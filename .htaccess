@@ -1,5 +1,11 @@
 DirectoryIndex index.html
 
+# Nur die Website ausliefern: Generator, Git- und Projektdateien sperren
+<FilesMatch "^(build\.py|\.gitignore|\.htaccess)$">
+  Require all denied
+</FilesMatch>
+RedirectMatch 404 ^/(\.git|\.claude|\.venv|_podklady)(/|$)
+
 # Startseite immer als «/» statt «/index.html» zeigen
 <IfModule mod_rewrite.c>
   RewriteEngine On

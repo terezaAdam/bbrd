@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Erzeugt die Website von bbrd.ch in ./site.
+"""Erzeugt die Website von bbrd.ch im Hauptordner des Repos.
 
 Einseiter: index.html mit den Abschnitten BBRD, Leistungen, Portfolio, Portrait,
 Kontakt (Anker in der Navigation). Dazu impressum.html und datenschutz.html.
@@ -7,7 +7,7 @@ Ausführen:  python3 build.py
 """
 from pathlib import Path
 
-OUT = Path(__file__).parent / "site"
+OUT = Path(__file__).parent  # Web liegt im Repo-Kern (Hosting deployt das ganze Repo)
 
 NAME = "Büro für Baukultur Raumentwicklung und Denkmalschutz"
 PHONE = "+41 78 235 59 47"
