@@ -1,5 +1,13 @@
 DirectoryIndex index.html
 
+# HTML immer beim Server nachfragen (neue Versionen sofort sichtbar);
+# CSS wird per ?v=… versioniert und darf gecacht werden.
+<IfModule mod_headers.c>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>
+
 # Nur die Website ausliefern: Generator, Git- und Projektdateien sperren
 <FilesMatch "^(build\.py|\.gitignore|\.htaccess)$">
   Require all denied
