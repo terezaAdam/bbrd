@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutz | BBRD</title>
+<meta name="description" content="Datenschutzerklärung von BBRD.">
+<link rel="preload" href="fonts/poppins-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/open-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="img/logo.webp" type="image/webp">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./#top" aria-label="BBRD – zum Seitenanfang">
+      <img src="img/logo.webp" alt="" width="46" height="46">
+      <span>Büro für Baukultur Raumentwicklung und Denkmalschutz</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Menü öffnen"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav" aria-label="Hauptnavigation">
+      <ul><li><a href="./#top" class="home">BBRD</a></li><li><a href="./#leistungen">Leistungen</a></li><li><a href="./#portfolio">Portfolio</a></li><li><a href="./#portrait">Portrait</a></li><li><a href="./#kontakt">Kontakt</a></li></ul>
+    </nav>
+  </div>
+</header>
+<main id="inhalt">
+<div class="page-head"><div class="wrap"><h1 class="section-title">Datenschutz</h1></div></div>
+<section>
+  <div class="wrap narrow legal">
+    <h2>Verantwortliche Stelle</h2>
+    <p>BBRD – Büro für Baukultur Raumentwicklung und Denkmalschutz, Dr. Richard Nemec-Tobler, Dipl. RP ETH, Seerietweg 2, 8051 Zürich, <a href="mailto:info@bbrd.ch">info@bbrd.ch</a></p>
+    <h2>Grundsatz</h2>
+    <p>Wir bearbeiten Personendaten im Einklang mit dem Schweizerischen Datenschutzgesetz (DSG). Personendaten werden nur erhoben, soweit dies für den Betrieb dieser Website und die Beantwortung Ihrer Anfragen erforderlich ist.</p>
+    <h2>Kontaktformular und E-Mail</h2>
+    <p>Wenn Sie uns über das Kontaktformular oder per E-Mail kontaktieren, bearbeiten wir die von Ihnen angegebenen Daten (Name, E-Mail-Adresse, Telefonnummer, Nachricht) ausschliesslich zur Bearbeitung Ihrer Anfrage. Eine Weitergabe an Dritte erfolgt nicht.</p>
+    <h2>Server-Logfiles</h2>
+    <p>Beim Aufruf dieser Website werden durch den Hosting-Anbieter technisch notwendige Daten (z. B. IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browsertyp) in Logfiles gespeichert. Diese Daten dienen der Sicherheit und dem stabilen Betrieb der Website.</p>
+    <h2>Cookies und Tracking</h2>
+    <p>Diese Website verwendet keine Cookies zu Analyse- oder Werbezwecken und bindet keine Inhalte Dritter (z. B. externe Schriften) ein.</p>
+    <h2>Ihre Rechte</h2>
+    <p>Sie haben das Recht auf Auskunft über Ihre bei uns bearbeiteten Personendaten sowie auf deren Berichtigung oder Löschung. Wenden Sie sich dazu an <a href="mailto:info@bbrd.ch">info@bbrd.ch</a>.</p>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="imprint">
+    <div class="wrap">
+      <span>© 2026 BBRD – Büro für Baukultur, Raumentwicklung und Denkmalschutz</span><span class="sep">|</span>
+      <span>Inhaber und Geschäftsleitung: Dr. Richard Nemec-Tobler, Dipl. RP ETH</span><span class="sep">|</span>
+      <span>Seerietweg 2, 8051 Zürich, Schweiz</span><span class="sep">|</span>
+      <span><a href="tel:+41782355947">+41 78 235 59 47</a></span><span class="sep">|</span>
+      <span><a href="mailto:info@bbrd.ch">info@bbrd.ch</a></span><span class="sep">|</span>
+      <span>Firmennummer / UID: CHE-410.488.651</span><span class="sep">|</span>
+      <span><a href="impressum.html">Impressum</a></span><span class="sep">|</span>
+      <span><a href="datenschutz.html">Datenschutz</a></span>
+    </div>
+  </div>
+</footer>
+<script>
+  (function () {
+    var b = document.querySelector('.nav-toggle'), n = document.getElementById('nav');
+    function setOpen(o) {
+      n.classList.toggle('open', o);
+      b.setAttribute('aria-expanded', o);
+      b.setAttribute('aria-label', o ? 'Menü schliessen' : 'Menü öffnen');
+    }
+    b.addEventListener('click', function () { setOpen(!n.classList.contains('open')); });
+    // Mobil: Menü nach Klick auf einen Anker schliessen
+    n.addEventListener('click', function (e) { if (e.target.closest('a')) setOpen(false); });
+
+    // Aktiven Menüpunkt beim Scrollen markieren
+    var links = [].slice.call(n.querySelectorAll('a[href*="#"]'));
+    var secs = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+    if (!secs.every(Boolean)) return;
+    function spy() {
+      var y = window.scrollY + 160, cur = 0;
+      secs.forEach(function (s, i) { if (s.offsetTop <= y) cur = i; });
+      if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 4) cur = secs.length - 1;
+      links.forEach(function (a, i) { if (i === cur) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+    }
+    window.addEventListener('scroll', spy, { passive: true });
+    spy();
+  })();
+</script>
+</body>
+</html>
