@@ -5,9 +5,12 @@ Einseiter: index.html mit den Abschnitten BBRD, Leistungen, Portfolio, Portrait,
 Kontakt (Anker in der Navigation). Dazu impressum.html und datenschutz.html.
 Ausführen:  python3 build.py
 """
+import hashlib
 from pathlib import Path
 
 OUT = Path(__file__).parent  # Web liegt im Repo-Kern (Hosting deployt das ganze Repo)
+# Version aus dem CSS-Inhalt: Browser laden nach jeder Änderung das neue CSS
+CSS_VERSION = hashlib.sha1((OUT / "css" / "style.css").read_bytes()).hexdigest()[:8]
 
 NAME = "Büro für Baukultur Raumentwicklung und Denkmalschutz"
 PHONE = "+41 78 235 59 47"
@@ -109,7 +112,7 @@ def page(filename, title, description, body):
 <meta name="description" content="{description}">
 <link rel="preload" href="fonts/poppins-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/open-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v={CSS_VERSION}">
 <link rel="icon" href="img/logo.webp" type="image/webp">
 </head>
 <body>
