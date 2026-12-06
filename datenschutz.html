@@ -68,6 +68,8 @@
     b.addEventListener('click', function () { setOpen(!n.classList.contains('open')); });
     // Mobil: Menü nach Klick auf einen Anker schliessen
     n.addEventListener('click', function (e) { if (e.target.closest('a')) setOpen(false); });
+    document.addEventListener('click', function (e) { if (!e.target.closest('.nav, .nav-toggle')) setOpen(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setOpen(false); });
 
     // Aktiven Menüpunkt beim Scrollen markieren
     var links = [].slice.call(n.querySelectorAll('a[href*="#"]'));
