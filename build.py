@@ -171,7 +171,7 @@ HOME = f"""<section class="hero" id="top">
 <section class="cta">
   <div class="wrap">
     <h2>Unabhängige Fachbeurteilung gesucht?</h2>
-    <p>Ob Rekursverfahren, Schutzwürdigkeitsfrage oder Ortsbildbeurteilung: Wir unterstützen Sie mit wissenschaftlich fundierten Analysen und praxistauglichen Empfehlungen.</p>
+    <p>Ob Rekursverfahren, Schutzwürdigkeitsfrage, Schutzfähigkeitsabklärung oder Ortsbildbeurteilung: Wir unterstützen Sie mit wissenschaftlich fundierten Analysen und praxistauglichen Empfehlungen.</p>
     <p style="margin-top:1.6em"><a class="btn" href="#kontakt">Projekt unverbindlich besprechen</a></p>
   </div>
 </section>"""
@@ -181,21 +181,21 @@ SERVICES = [
     ("kanzleien", "Kanzleien und Baujuristen", [
         ("Rekurs- und Beschwerdeverfahren: Zweitmeinung einholen",
          "Sind in einem Rekurs- oder Beschwerdeverfahren denkmalpflegerische oder ortsbildbezogene Fragestellungen gemäss RPG, NHG oder PBG relevant? Wir sind auf komplexe Fälle spezialisiert und erarbeiten fristgerecht wissenschaftlich fundierte Stellungnahmen sowie Gegengutachten. Dabei prüfen wir Gutachten, behördliche Beurteilungen und Entscheide sowie Einsprachen von Privatpersonen und rekursberechtigten Organisationen (RBO) auf Plausibilität und Schlüssigkeit."),
-        ("Schutzwürdigkeitsgutachten und Schutzumfang",
-         "Ist die Schutzwürdigkeit eines Gebäudes oder einer Baugruppe gemäss § 203 PBG umstritten? Besteht Klärungsbedarf beim Schutzumfang oder bei den Schutzmassnahmen? Wir ermitteln anhand bauhistorischer Recherchen und wissenschaftlicher Analysen die massgebenden kulturgeschichtlichen Zeugniswerte und beurteilen den Eigenwert und Situationswert des Objekts. Ausgehend davon begründen wir den Schutzumfang und prüfen die Möglichkeiten baulicher Veränderungen."),
+        ("Schutzfähigkeit – Schutzwürdigkeit – Schutzumfang",
+         "Ist die Schutzwürdigkeit eines Gebäudes oder einer Baugruppe gemäss § 203 PBG umstritten? Besteht Klärungsbedarf hinsichtlich der Schutzfähigkeit, des Schutzumfangs oder der erforderlichen Schutzmassnahmen? Wir führen bauhistorische Recherchen und wissenschaftliche Analysen durch, ermitteln die massgebenden kulturgeschichtlichen Zeugniswerte und beurteilen den Eigenwert und Situationswert des Objekts. Auf dieser Grundlage begründen wir den Schutzumfang und prüfen die Möglichkeiten baulicher Veränderungen. Das Ergebnis ist eine schriftliche, wissenschaftlich begründete Beurteilung für Ihre Rekurs- oder Beschwerdeschrift."),
         ("Ortsbildschutz und Gestaltung",
-         "Wird die Gestaltung eines Bauvorhabens in einer Kernzone oder innerhalb eines schutzwürdigen Ortsbildes mit Verweis auf die erhöhten Anforderungen gemäss § 238 PBG infrage gestellt? Hat Ihre Mandantschaft Einsprache gegen ein Bauprojekt erhoben? Wir analysieren die städtebauliche Setzung, Körnigkeit und Volumetrie des Projekts. Auf dieser Grundlage beurteilen wir die Auswirkungen des Bauvorhabens auf das Ortsbild und die Umgebung und schaffen eine belastbare Grundlage für eine Interessenabwägung."),
+         "Wird die Gestaltung eines Bauvorhabens in einer Kernzone oder innerhalb eines schutzwürdigen Ortsbildes mit Verweis auf die erhöhten Anforderungen gemäss § 238 PBG infrage gestellt? Hat Ihre Mandantschaft Einsprache gegen ein Bauprojekt erhoben? Wir analysieren die städtebauliche Setzung, Körnigkeit und Volumetrie des Projekts. Auf dieser Grundlage beurteilen wir seine Auswirkungen auf das Ortsbild und die Umgebung und schaffen eine belastbare Grundlage für eine Interessenabwägung."),
     ]),
     ("bauherrschaften", "Bauherrenvertretung und Architekturbüros", [
         ("Bauherrschaft und Baumanagement",
          "Planen Sie den Umbau oder die Sanierung eines historischen Gebäudes? Verzögert sich das Baubewilligungsverfahren aufgrund denkmalpflegerischer oder ortsbildbezogener Anforderungen? Gibt es Konflikte mit den Behörden oder der Nachbarschaft? Wir klären die fachlichen Anforderungen, erarbeiten fundierte Entscheidungsgrundlagen für Ihr Baumanagement und schaffen so eine solide Basis für die jeweiligen SIA-Projektphasen."),
         ("Denkmalpflegerische Projektbegleitung",
-         "Lassen sich denkmalpflegerische Anforderungen mit Ihren Projektzielen vereinbaren? Hat die Behörde Einwände gegen Ihr Bauvorhaben oder Teile davon erhoben oder ein Hinderungsschreiben zugestellt? Wir analysieren Zielkonflikte, prüfen alternative Lösungsansätze und begleiten Sie bei der Weiterentwicklung des Projekts. Dabei entwickeln wir mit Ihnen denkmalverträgliche Lösungen und unterstützen Sie bei deren Abstimmung mit Planenden und Behörden."),
+         "Lassen sich denkmalpflegerische Anforderungen mit Ihren Projektzielen vereinbaren? Hat die Behörde Einwände gegen Ihr Bauvorhaben oder Teile davon erhoben oder ein Hinderungsschreiben zugestellt? Wir analysieren Zielkonflikte, prüfen alternative Lösungsansätze und begleiten Sie bei der Weiterentwicklung des Projekts. Dabei entwickeln wir mit Ihnen denkmalverträgliche Lösungen und unterstützen Sie bei deren Abstimmung mit den Behörden."),
         ("Baudokumentationen und Massnahmenkonzepte",
-         "Benötigen Sie eine umfassende oder punktuelle Bestandsaufnahme, eine quellengestützte bauhistorische Untersuchung oder ein Massnahmenkonzept? Wir analysieren die Baugeschichte sowie die Bausubstanz einschliesslich einzelner Bauteile und Bauphasen, erstellen Baudokumentationen, Hausanalysen und Massnahmenkonzepte und schaffen damit eine fachlich fundierte Grundlage für Ihre weitere Projektierung."),
+         "Benötigen Sie eine umfassende oder punktuelle Bestandsaufnahme, eine quellengestützte bauhistorische Untersuchung oder ein Massnahmenkonzept? Wir analysieren die Baugeschichte sowie die Bausubstanz einschliesslich einzelner Bauteile und Bauphasen, erstellen Baudokumentationen und Hausanalysen, konzipieren geeignete Massnahmen und schaffen damit eine fachlich fundierte Grundlage für Ihre weitere Projektierung."),
     ]),
     ("gemeinden", "Gemeinden und Kantone", [
-        ("Provokationsbegehren und Schutzwürdigkeitsgutachten",
+        ("Schutzwürdigkeitsgutachten bei Provokationsbegehren",
          "Liegt Ihrer Gemeinde ein Provokationsbegehren vor, das eine Klärung der Schutzwürdigkeit und möglicher Schutzmassnahmen für ein Gebäude oder eine Baugruppe gemäss PBG erfordert? Verlangen Grundeigentümer einen Entscheid? Wir erstellen speditiv wissenschaftlich fundierte Gutachten zur Schutzwürdigkeit und zum Schutzumfang als Grundlage behördlicher Entscheide und Schutzverträge."),
         ("Ortsplanungsrevisionen und Inventare",
          "Verzögert sich die Ortsplanungsrevision aufgrund ungeklärter Fragen des Ortsbildschutzes oder Denkmalschutzes oder wegen fehlender Schutzinventare? Wir überprüfen die vorhandenen Planungsgrundlagen phasenweise, berücksichtigen Ortsbilder von nationaler, regionaler und lokaler Bedeutung und erarbeiten Schutzinventare sowie Grundlagen für die kommunale Nutzungsplanung."),
@@ -226,64 +226,50 @@ LEISTUNGEN = f"""<div class="page-head" id="leistungen">
 {groups}"""
 
 # ---------------------------------------------------------------- Portfolio
-CLIENTS = [
-    "Rechtskanzlei Wolfer &amp; Frey Rechtsanwälte",
-    "Rechtskanzlei weberlegal | Attorney at Law",
-    "PROTEKTA Rechtsschutz-Versicherung AG",
-    "Rechtskanzlei Raum &amp; Recht AG",
-    "RA Hans-Beat Keller",
-    "RA Tobias Hobi",
-    "Genico Family Office AG",
-    "Winklmann Bauherrenvertretung GmbH",
-    "IMAG Gruppe (IM Baumanagement AG)",
-    "XANIA Real Estate AG, Zürich",
-    "Architekturbüro Altorfer Architekten",
-    "Architekturbüro NE.AA GmbH, Basel",
-    "Architekturbüro mépp ag",
-    "HypothekenZentrum AG, Zürich",
-    "Stiftung Geschichte Kloster Muri",
-    "Gemeinde Hausen am Albis",
-    "Gemeinde Dietlikon",
-    "Gemeinde Zumikon",
-    "Stadt Wetzikon",
-    "Kanton Zürich",
-    "Kanton Thurgau",
+# Auftraggeberschaft in drei Gruppen (Reihenfolge gemäss Kunde, Stand 12/2026)
+CLIENT_GROUPS = [
+    ("Kanzleien", [
+        "Protekta Rechtsschutz-Versicherung AG",
+        "Rechtskanzlei Raum &amp; Recht AG",
+        "Rechtskanzlei Wolfer &amp; Frey Rechtsanwälte",
+        "Rechtskanzlei weberlegal | Attorney at Law",
+        "RA Hans-Beat Keller",
+        "RA Tobias Hobi",
+    ]),
+    ("Bauherrschaften und Architekturbüros", [
+        "Genico Family Office AG",
+        "IMAG Gruppe (IM Baumanagement AG)",
+        "Winklmann Bauherrenvertretung GmbH",
+        "XANIA Real Estate AG, Zürich",
+        "Architekturbüro Altorfer Architekten",
+        "Architekturbüro mépp ag",
+        "Architekturbüro NE.AA GmbH, Basel",
+        "HypothekenZentrum AG, Zürich",
+        "Stiftung Geschichte Kloster Muri",
+    ]),
+    ("Gemeinden und Kantone", [
+        "Gemeinde Männedorf",
+        "Gemeinde Zumikon",
+        "Gemeinde Hausen am Albis",
+        "Gemeinde Dietlikon",
+        "Stadt Wetzikon",
+        "Kanton Zürich",
+        "Kanton Thurgau",
+    ]),
 ]
-SCHUTZ = "Schutzwürdigkeitsgutachten. Festlegung des Schutzumfangs gemäss § 203 und § 213 PBG (Provokationsbegehren). Denkmalpflegerische Beratung"
-# Projekte ohne Bilder (Wunsch Kunde): Ort + Beschreibung
-PROJECTS = [
-    ("Hausen am Albis", SCHUTZ),
-    ("Dietlikon", SCHUTZ),
-    ("Stallikon", "Denkmalpflegerische Beratung"),
-    ("Zumikon", SCHUTZ),
-    ("Meggen", "Baugesuche und Bauberatung, Mandat Bereichsleitung"),
-    ("Fehraltorf", "Baurechtsentscheide gemäss § 205 PBG: Verordnung – Verfügung – Vertrag"),
-    ("Kloster Muri", "Baudokumentationen, Mandat Stiftung Kloster Muri"),
-    ("Wetzikon", SCHUTZ),
-    ("Kanton Zürich", "Schutzwürdigkeitsgutachten, Dokumentation"),
-    ("Baden", "Rechtsetzung und Baubewilligung"),
-]
-clients = "".join(f"<li>{c}</li>" for c in CLIENTS)
-projects = "".join(
-    f'<article class="project"><h3>{t}</h3><p>{d}</p></article>'
-    for t, d in PROJECTS
+client_groups = "".join(
+    f'<div class="client-group"><h3>{title}</h3><ul>{"".join(f"<li>{c}</li>" for c in items)}</ul></div>'
+    for title, items in CLIENT_GROUPS
 )
 PORTFOLIO = f"""<div class="page-head" id="portfolio">
   <div class="wrap">
     <h2 class="section-title">Portfolio</h2>
-    <p>Kanzleien | Bauherrschaften und Architekturbüros | Gemeinden und Kantone</p>
   </div>
 </div>
 <section>
   <div class="wrap">
-    <h2>Auftraggeberinnen und Auftraggeber (Auswahl)</h2>
-    <div class="clients"><ul>{clients}</ul></div>
-  </div>
-</section>
-<section style="padding-top:0">
-  <div class="wrap">
-    <h2>Ausgewählte Mandate</h2>
-    <div class="projects">{projects}</div>
+    <h2>Auftraggeberschaft und aktuelle Mandate</h2>
+    <div class="client-groups">{client_groups}</div>
   </div>
 </section>"""
 
@@ -292,8 +278,8 @@ PORTRAIT = f"""<section class="portrait-band" id="portrait" aria-labelledby="por
   <div class="wrap">
     <blockquote>
       <h2 class="section-title" id="portrait-title">Portrait</h2>
-      <p>Im Spannungsfeld von Bauinteressen und Denkmalschutz müssen beide Seiten in den Blick genommen werden, um den jeweiligen Anforderungen gerecht werden zu können.</p>
-      <p>Meinen Schwerpunkt sehe ich darin, auf «<em>eine sachliche, auf wissenschaftliche Kriterien abgestützte Gesamtbeurteilung</em>» <cite>(BGE 120 Ia 270 E. 4a)</cite> hinzuarbeiten. Nur so lässt sich feststellen, ob ein Ausgleich möglich ist und wie er aussehen kann.</p>
+      <p>Im Spannungsfeld von Bauinteressen und Denkmalschutz müssen beide Seiten in den Blick genommen werden. Nur so gelingt es, den jeweiligen Anforderungen gerecht zu werden.</p>
+      <p>Meinen Schwerpunkt sehe ich darin, «<em>eine sachliche, auf wissenschaftliche Kriterien abgestützte Gesamtbeurteilung</em>» <cite>(BGE 120 Ia 270 E. 4a)</cite> vorzubereiten. Erst sie zeigt, ob ein Ausgleich möglich ist und wie er aussehen kann.</p>
     </blockquote>
     <img src="img/portrait.webp" alt="Dr. Richard Nemec-Tobler" width="800" height="1004">
   </div>
@@ -305,11 +291,11 @@ PORTRAIT = f"""<section class="portrait-band" id="portrait" aria-labelledby="por
     <p>Die Arbeit von BBRD basiert auf einer langjährigen Tätigkeit in den Bereichen Denkmalpflege, Ortsbildschutz, Raumplanung, Baubewilligung und Baukultur. In Führungs- und Fachfunktionen konnten breite Erfahrungen sowohl in Verwaltung und Baukommissionen als auch in Forschung, Lehre und Planungspraxis gewonnen werden.</p>
     <h2>Ausgewählte Stationen</h2>
     <ul>
-      <li><strong>Kanton Thurgau, Denkmalpflege.</strong> Geschäftsleitung, Abteilungsleiter Inventarisation und Dokumentation</li>
-      <li><strong>Stadt Baden (AG).</strong> Leitungsteam, Bereichsleiter Rechtsetzung und Baubewilligung</li>
-      <li><strong>CSD Ingenieure AG, Bern.</strong> Kaderfunktion im Bereich klimaangepasste Raum- und Siedlungsentwicklung</li>
-      <li><strong>Universität Bern, Architekturgeschichte und Denkmalpflege.</strong> Dozent und Projektleiter</li>
-      <li><strong>Bayerisches Landesamt für Denkmalpflege.</strong> Leiter Pressereferat, Bauberater und Inventarisator</li>
+      <li><strong>Kanton Thurgau, Denkmalpflege</strong> – Geschäftsleitung, Abteilungsleiter Inventarisation und Dokumentation</li>
+      <li><strong>Stadt Baden (AG)</strong> – Leitungsteam, Bereichsleiter Rechtsetzung und Baubewilligung</li>
+      <li><strong>CSD Ingenieure AG, Bern</strong> – Kaderfunktion im Bereich klimaangepasste Raum- und Siedlungsentwicklung</li>
+      <li><strong>Universität Bern, Architekturgeschichte und Denkmalpflege</strong> – Dozent und Projektleiter</li>
+      <li><strong>Bayerisches Landesamt für Denkmalpflege</strong> – Leiter Pressereferat, Bauberater und Inventarisator</li>
     </ul>
     <h2>Ausbildung</h2>
     <ul>
