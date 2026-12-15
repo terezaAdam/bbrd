@@ -60,7 +60,7 @@ def footer():
     return f"""<footer class="site-footer">
   <div class="imprint">
     <div class="wrap">
-      <span>© 2026 BBRD – Büro für Baukultur, Raumentwicklung und Denkmalschutz</span><span class="sep">|</span>
+      <span>© 2027 BBRD – Büro für Baukultur, Raumentwicklung und Denkmalschutz</span><span class="sep">|</span>
       <span>Inhaber und Geschäftsleitung: {OWNER}</span><span class="sep">|</span>
       <span>{STREET}, {CITY}, Schweiz</span><span class="sep">|</span>
       <span><a href="tel:{PHONE_HREF}">{PHONE}</a></span><span class="sep">|</span>
