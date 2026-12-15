@@ -126,7 +126,7 @@ a.card:hover { background: #e6e2db; transform: translateY(-2px); color: var(--br
 .cv ul { margin: 0; padding: 0; list-style: none; }
 .cv li { padding: 10px 0 10px 22px; position: relative; border-bottom: 1px solid var(--line); }
 .cv li::before { content: ""; position: absolute; left: 0; top: 21px; width: 8px; height: 2px; background: var(--orange); }
-.cv li strong { color: var(--brown); font-weight: 600; }
+.cv li strong { color: inherit; font-weight: 400; }
 .person-name { font-family: var(--head); font-weight: 500; font-size: 1.35rem; color: var(--brown); margin-bottom: 1.4em; }
 
 /* ---------- Kontakt ---------- */
