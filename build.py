@@ -132,7 +132,7 @@ HOME = f"""<section class="hero" id="top">
   <div class="wrap">
     <h1>{NAME}</h1>
   </div>
-  <p class="credit">Schutzwürdigkeitsgutachten. ETH, Hauptgebäude, Bauabschnitt 3, Alfred Roth. ©bbrd 2024, publ. mit Erlaubnis der ETH.</p>
+  <p class="credit">Schutzwürdigkeitsgutachten. ETH, Hauptgebäude, Bauabschnitt 3, Alfred Roth.<br>©bbrd 2024, publ. mit Erlaubnis der ETH.</p>
 </section>
 
 <section>
