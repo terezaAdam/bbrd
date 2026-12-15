@@ -57,14 +57,12 @@ p { margin: 0 0 1em; }
 .nav-toggle span { display: block; width: 22px; height: 2px; background: var(--brown); margin: 4px 0; }
 
 /* ---------- Hero ---------- */
-.hero { position: relative; min-height: clamp(320px, 42vw, 520px); display: grid; place-items: center; text-align: center; background: #e9e5df url("../img/hero.webp") center 55% / cover no-repeat; }
-.hero .wrap { position: relative; padding-top: 40px; padding-bottom: 40px; }
-.hero h1 { display: inline-block; background: rgba(255, 255, 255, .86); padding: .45em .9em; }
-.hero .credit { background: rgba(255, 255, 255, .75); padding: 2px 8px; }
-.hero h1 { font-size: clamp(1.5rem, 2.45vw, 2.2rem); font-weight: 600; margin: 0; }
-@media (min-width: 900px) { .hero h1 { white-space: nowrap; } }
-.hero p { color: var(--brown); font-size: 1.05rem; margin: .8em 0 0; }
-.hero .credit { position: absolute; right: 12px; bottom: 8px; font-size: .7rem; color: #6b6466; margin: 0; }
+/* Hero wie auf dem bisherigen Web: Foto stark aufgehellt, grosser oranger Titel */
+.hero { position: relative; min-height: clamp(340px, 36vw, 560px); display: grid; place-items: center; text-align: center; background: #e9e5df url("../img/hero.webp") center 78% / cover no-repeat; }
+.hero::before { content: ""; position: absolute; inset: 0; background: rgba(255, 255, 255, .66); }
+.hero .wrap { position: relative; max-width: 900px; padding-top: 56px; padding-bottom: 72px; }
+.hero h1 { font-size: clamp(2rem, 4.6vw, 4.4rem); font-weight: 600; line-height: 1.15; margin: 0; text-wrap: balance; }
+.hero .credit { position: absolute; right: 14px; bottom: 10px; max-width: 360px; text-align: right; font-size: .78rem; line-height: 1.6; color: #6b6466; margin: 0; }
 
 .page-head { background: #fff; padding: 72px 0 36px; }
 .section-title { font-size: clamp(1.6rem, 3vw, 2.3rem); font-weight: 500; letter-spacing: 0; text-transform: none; margin: 0 0 .3em; }
@@ -194,8 +192,8 @@ a.card:hover { background: #e6e2db; transform: translateY(-2px); color: var(--br
   .nav-toggle[aria-expanded="true"] { border-color: var(--orange); }
   .brand span { display: block; white-space: normal; font-size: .8rem; line-height: 1.35; }
   section { padding: 48px 0; }
-  .hero { min-height: 360px; }
-  .hero .credit { left: 0; right: 0; bottom: 0; font-size: .62rem; line-height: 1.4; padding: 4px 10px; }
+  .hero { min-height: 340px; }
+  .hero .credit { left: 12px; right: 12px; max-width: none; font-size: .62rem; line-height: 1.4; }
   .imprint .sep { display: none; }
   .imprint span { display: block; }
 }
