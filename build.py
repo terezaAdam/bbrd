@@ -132,13 +132,13 @@ HOME = f"""<section class="hero" id="top">
   <div class="wrap">
     <h1>{NAME}</h1>
   </div>
-  <p class="credit">Schutzwürdigkeitsgutachten. ETH, Hauptgebäude, Bauabschnitt 3, Alfred Roth.<br>©bbrd 2024, publ. mit Erlaubnis der ETH.</p>
+  <p class="credit">Schutzwürdigkeitsgutachten<br>ETH, Hauptgebäude, Bauabschnitt 3<br>©bbrd 2024, publ. mit Erlaubnis der ETH.</p>
 </section>
 
 <section>
   <div class="wrap narrow center">
     <h2>Fachliche Grundlagen für anspruchsvolle Entscheidungen</h2>
-    <p class="lead">Wir erstellen unabhängige Gutachten und Fachbeurteilungen in den Bereichen Denkmalschutz, Ortsbildschutz, Raumplanung und Baukultur. Damit schaffen wir belastbare Entscheidungsgrundlagen für Kanzleien, Bauherrschaften, Architekturbüros sowie Gemeinden und Kantone in Planungs-, Bewilligungs- und Rechtsverfahren.</p>
+    <p class="lead">Wir sind auf komplexe Fälle spezialisiert. Unser Leistungsangebot umfasst unabhängige Gutachten und Fachbeurteilungen in den Bereichen Denkmalschutz, Ortsbildschutz, Raumplanung und Baukultur. Damit schaffen wir belastbare Entscheidungsgrundlagen für Kanzleien, Bauherrschaften, Architekturbüros sowie Gemeinden und Kantone in Planungs-, Bewilligungs- und Rechtsverfahren.</p>
   </div>
 </section>
 
