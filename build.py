@@ -16,6 +16,8 @@ NAME = "Büro für Baukultur Raumentwicklung und Denkmalschutz"
 PHONE = "+41 78 235 59 47"
 PHONE_HREF = "+41782355947"
 EMAIL = "info@bbrd.ch"
+# Web3Forms: öffentlicher Zugangsschlüssel des Formulars (gehört ins HTML, kein Passwort)
+WEB3FORMS_KEY = "ad1cd761-f98c-48c7-9843-282d7538f6e6"
 STREET = "Seerietweg 2"
 CITY = "8051 Zürich"
 UID = "CHE-410.488.651"
@@ -323,7 +325,10 @@ KONTAKT = f"""<section class="contact-section" id="kontakt">
         <li>{ICON_PIN}<span>{STREET}<br>{CITY}</span></li>
       </ul>
     </div>
-    <form class="form" action="kontakt.php" method="post">
+    <form class="form" id="kontaktformular" action="https://api.web3forms.com/submit" method="post">
+      <input type="hidden" name="access_key" value="{WEB3FORMS_KEY}">
+      <input type="hidden" name="subject" value="Neue Anfrage über bbrd.ch">
+      <input type="hidden" name="from_name" value="BBRD Website">
       <div id="form-msg" class="form-msg" role="status" hidden></div>
       <label for="f-name">Name</label>
       <input id="f-name" name="name" autocomplete="name" required>
@@ -333,20 +338,32 @@ KONTAKT = f"""<section class="contact-section" id="kontakt">
       <input id="f-mail" name="email" type="email" autocomplete="email" required>
       <label for="f-msg">Nachricht</label>
       <textarea id="f-msg" name="nachricht" required></textarea>
-      <div class="hp" aria-hidden="true"><label for="f-web">Website</label><input id="f-web" name="website" tabindex="-1" autocomplete="off"></div>
+      <div class="hp" aria-hidden="true"><label for="f-bot">Bitte nicht ausfüllen</label><input id="f-bot" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></div>
       <p class="note">Ihre Angaben verwenden wir nur zur Beantwortung Ihrer Anfrage (siehe <a href="datenschutz.html">Datenschutz</a>).</p>
       <button class="btn" type="submit">Absenden</button>
     </form>
   </div>
 </section>
 <script>
+  // Versand über Web3Forms (ohne Seitenwechsel); ohne JavaScript sendet das Formular direkt an Web3Forms.
   (function () {{
-    var s = new URLSearchParams(location.search).get('gesendet'), m = document.getElementById('form-msg');
-    if (s === null) return;
-    m.textContent = s === '1' ? 'Vielen Dank! Ihre Nachricht wurde gesendet. Wir melden uns in Kürze.'
-                              : 'Die Nachricht konnte nicht gesendet werden. Bitte schreiben Sie uns an {EMAIL}.';
-    m.hidden = false;
-    document.getElementById('kontakt').scrollIntoView();
+    var f = document.getElementById('kontaktformular'), m = document.getElementById('form-msg'), b = f.querySelector('button');
+    function show(ok) {{
+      m.textContent = ok ? 'Vielen Dank! Ihre Nachricht wurde gesendet. Wir melden uns in Kürze.'
+                         : 'Die Nachricht konnte nicht gesendet werden. Bitte schreiben Sie uns an {EMAIL}.';
+      m.className = 'form-msg ' + (ok ? 'ok' : 'err');
+      m.hidden = false;
+      m.scrollIntoView({{ block: 'center' }});
+    }}
+    f.addEventListener('submit', function (e) {{
+      e.preventDefault();
+      b.disabled = true; b.textContent = 'Wird gesendet …';
+      fetch(f.action, {{ method: 'POST', headers: {{ Accept: 'application/json' }}, body: new FormData(f) }})
+        .then(function (r) {{ return r.json(); }})
+        .then(function (d) {{ show(!!d.success); if (d.success) f.reset(); }})
+        .catch(function () {{ show(false); }})
+        .then(function () {{ b.disabled = false; b.textContent = 'Absenden'; }});
+    }});
   }})();
 </script>"""
 
@@ -376,7 +393,7 @@ DATENSCHUTZ = f"""<div class="page-head"><div class="wrap"><h1 class="section-ti
     <h2>Grundsatz</h2>
     <p>Wir bearbeiten Personendaten im Einklang mit dem Schweizerischen Datenschutzgesetz (DSG). Personendaten werden nur erhoben, soweit dies für den Betrieb dieser Website und die Beantwortung Ihrer Anfragen erforderlich ist.</p>
     <h2>Kontaktformular und E-Mail</h2>
-    <p>Wenn Sie uns über das Kontaktformular oder per E-Mail kontaktieren, bearbeiten wir die von Ihnen angegebenen Daten (Name, E-Mail-Adresse, Telefonnummer, Nachricht) ausschliesslich zur Bearbeitung Ihrer Anfrage. Eine Weitergabe an Dritte erfolgt nicht.</p>
+    <p>Wenn Sie uns über das Kontaktformular oder per E-Mail kontaktieren, bearbeiten wir die von Ihnen angegebenen Daten (Name, E-Mail-Adresse, Telefonnummer, Nachricht) ausschliesslich zur Bearbeitung Ihrer Anfrage. Für die Übermittlung der Formularangaben per E-Mail nutzen wir den Dienst Web3Forms (web3forms.com); die Angaben werden dabei über dessen Server an uns weitergeleitet. Eine weitere Weitergabe an Dritte erfolgt nicht.</p>
     <h2>Server-Logfiles</h2>
     <p>Beim Aufruf dieser Website werden durch den Hosting-Anbieter technisch notwendige Daten (z. B. IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browsertyp) in Logfiles gespeichert. Diese Daten dienen der Sicherheit und dem stabilen Betrieb der Website.</p>
     <h2>Cookies und Tracking</h2>

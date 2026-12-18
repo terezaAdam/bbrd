@@ -149,7 +149,8 @@ a.card:hover { background: #e6e2db; transform: translateY(-2px); color: var(--br
 .form .note { font-size: .8rem; color: rgba(255,255,255,.85); }
 .form .btn { background: #fff; color: var(--brown); }
 .form .btn:hover { background: var(--soft-accent); color: var(--brown); }
-.form-msg { padding: 14px 18px; margin-bottom: 20px; background: #fff; color: var(--brown); }
+.form-msg { padding: 14px 18px; margin-bottom: 20px; background: #fff; color: var(--brown); border-left: 4px solid var(--orange); }
+.form-msg.err { border-left-color: #b3261e; }
 
 /* ---------- Fuss (heller) ---------- */
 .site-footer { background: var(--soft); color: var(--soft-text); }

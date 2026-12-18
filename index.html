@@ -7,7 +7,7 @@
 <meta name="description" content="Unabhängige Gutachten und Fachbeurteilungen in Denkmalschutz, Ortsbildschutz, Raumplanung und Baukultur – für Kanzleien, Bauherrschaften, Architekturbüros, Gemeinden und Kantone.">
 <link rel="preload" href="fonts/poppins-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/open-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/style.css?v=18976637">
+<link rel="stylesheet" href="css/style.css?v=914b6c2e">
 <link rel="icon" href="img/logo.webp" type="image/webp">
 </head>
 <body>
@@ -159,7 +159,10 @@
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span>Seerietweg 2<br>8051 Zürich</span></li>
       </ul>
     </div>
-    <form class="form" action="kontakt.php" method="post">
+    <form class="form" id="kontaktformular" action="https://api.web3forms.com/submit" method="post">
+      <input type="hidden" name="access_key" value="ad1cd761-f98c-48c7-9843-282d7538f6e6">
+      <input type="hidden" name="subject" value="Neue Anfrage über bbrd.ch">
+      <input type="hidden" name="from_name" value="BBRD Website">
       <div id="form-msg" class="form-msg" role="status" hidden></div>
       <label for="f-name">Name</label>
       <input id="f-name" name="name" autocomplete="name" required>
@@ -169,20 +172,32 @@
       <input id="f-mail" name="email" type="email" autocomplete="email" required>
       <label for="f-msg">Nachricht</label>
       <textarea id="f-msg" name="nachricht" required></textarea>
-      <div class="hp" aria-hidden="true"><label for="f-web">Website</label><input id="f-web" name="website" tabindex="-1" autocomplete="off"></div>
+      <div class="hp" aria-hidden="true"><label for="f-bot">Bitte nicht ausfüllen</label><input id="f-bot" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></div>
       <p class="note">Ihre Angaben verwenden wir nur zur Beantwortung Ihrer Anfrage (siehe <a href="datenschutz.html">Datenschutz</a>).</p>
       <button class="btn" type="submit">Absenden</button>
     </form>
   </div>
 </section>
 <script>
+  // Versand über Web3Forms (ohne Seitenwechsel); ohne JavaScript sendet das Formular direkt an Web3Forms.
   (function () {
-    var s = new URLSearchParams(location.search).get('gesendet'), m = document.getElementById('form-msg');
-    if (s === null) return;
-    m.textContent = s === '1' ? 'Vielen Dank! Ihre Nachricht wurde gesendet. Wir melden uns in Kürze.'
-                              : 'Die Nachricht konnte nicht gesendet werden. Bitte schreiben Sie uns an info@bbrd.ch.';
-    m.hidden = false;
-    document.getElementById('kontakt').scrollIntoView();
+    var f = document.getElementById('kontaktformular'), m = document.getElementById('form-msg'), b = f.querySelector('button');
+    function show(ok) {
+      m.textContent = ok ? 'Vielen Dank! Ihre Nachricht wurde gesendet. Wir melden uns in Kürze.'
+                         : 'Die Nachricht konnte nicht gesendet werden. Bitte schreiben Sie uns an info@bbrd.ch.';
+      m.className = 'form-msg ' + (ok ? 'ok' : 'err');
+      m.hidden = false;
+      m.scrollIntoView({ block: 'center' });
+    }
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      b.disabled = true; b.textContent = 'Wird gesendet …';
+      fetch(f.action, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(f) })
+        .then(function (r) { return r.json(); })
+        .then(function (d) { show(!!d.success); if (d.success) f.reset(); })
+        .catch(function () { show(false); })
+        .then(function () { b.disabled = false; b.textContent = 'Absenden'; });
+    });
   })();
 </script>
 </main>
