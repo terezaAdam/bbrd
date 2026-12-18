@@ -7,7 +7,7 @@
 <meta name="description" content="Unabhängige Gutachten und Fachbeurteilungen in Denkmalschutz, Ortsbildschutz, Raumplanung und Baukultur – für Kanzleien, Bauherrschaften, Architekturbüros, Gemeinden und Kantone.">
 <link rel="preload" href="fonts/poppins-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/open-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/style.css?v=914b6c2e">
+<link rel="stylesheet" href="css/style.css?v=ded8fc25">
 <link rel="icon" href="img/logo.webp" type="image/webp">
 </head>
 <body>
@@ -215,6 +215,22 @@
     </div>
   </div>
 </footer>
+<div class="cookie-bar" id="cookie-bar" role="region" aria-label="Hinweis zu Cookies" hidden>
+  <p>Diese Website verwendet keine Cookies und keine Analyse- oder Tracking-Dienste. Weitere Informationen finden Sie in der <a href="datenschutz.html#cookies">Datenschutzerklärung</a>.</p>
+  <button class="btn" type="button" id="cookie-ok">OK</button>
+</div>
+<script>
+  // Cookie-Hinweis: nur Information; das Schliessen wird im Browser (localStorage) gemerkt, nicht in einem Cookie.
+  (function () {
+    var bar = document.getElementById('cookie-bar');
+    try { if (localStorage.getItem('bbrd-hinweis') === '1') return; } catch (e) {}
+    bar.hidden = false;
+    document.getElementById('cookie-ok').addEventListener('click', function () {
+      bar.hidden = true;
+      try { localStorage.setItem('bbrd-hinweis', '1'); } catch (e) {}
+    });
+  })();
+</script>
 <script>
   (function () {
     var b = document.querySelector('.nav-toggle'), n = document.getElementById('nav');

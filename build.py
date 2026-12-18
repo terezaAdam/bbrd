@@ -73,6 +73,22 @@ def footer():
     </div>
   </div>
 </footer>
+<div class="cookie-bar" id="cookie-bar" role="region" aria-label="Hinweis zu Cookies" hidden>
+  <p>Diese Website verwendet keine Cookies und keine Analyse- oder Tracking-Dienste. Weitere Informationen finden Sie in der <a href="datenschutz.html#cookies">Datenschutzerklärung</a>.</p>
+  <button class="btn" type="button" id="cookie-ok">OK</button>
+</div>
+<script>
+  // Cookie-Hinweis: nur Information; das Schliessen wird im Browser (localStorage) gemerkt, nicht in einem Cookie.
+  (function () {{
+    var bar = document.getElementById('cookie-bar');
+    try {{ if (localStorage.getItem('bbrd-hinweis') === '1') return; }} catch (e) {{}}
+    bar.hidden = false;
+    document.getElementById('cookie-ok').addEventListener('click', function () {{
+      bar.hidden = true;
+      try {{ localStorage.setItem('bbrd-hinweis', '1'); }} catch (e) {{}}
+    }});
+  }})();
+</script>
 <script>
   (function () {{
     var b = document.querySelector('.nav-toggle'), n = document.getElementById('nav');
@@ -394,6 +410,8 @@ DATENSCHUTZ = f"""<div class="page-head"><div class="wrap"><h1 class="section-ti
     <p>Wir bearbeiten Personendaten im Einklang mit dem Schweizerischen Datenschutzgesetz (DSG). Personendaten werden nur erhoben, soweit dies für den Betrieb dieser Website und die Beantwortung Ihrer Anfragen erforderlich ist.</p>
     <h2>Kontaktformular und E-Mail</h2>
     <p>Wenn Sie uns über das Kontaktformular oder per E-Mail kontaktieren, bearbeiten wir die von Ihnen angegebenen Daten (Name, E-Mail-Adresse, Telefonnummer, Nachricht) ausschliesslich zur Bearbeitung Ihrer Anfrage. Für die Übermittlung der Formularangaben per E-Mail nutzen wir den Dienst Web3Forms (web3forms.com); die Angaben werden dabei über dessen Server an uns weitergeleitet. Eine weitere Weitergabe an Dritte erfolgt nicht.</p>
+    <h2 id="cookies">Cookies und Tracking</h2>
+    <p>Diese Website verwendet keine Cookies und setzt keine Analyse-, Tracking- oder Werbedienste ein. Schriften und Bilder werden direkt von unserem Server geladen. Damit der Hinweis zu Cookies nicht bei jedem Besuch erneut erscheint, wird nach dem Klick auf «OK» lediglich ein entsprechender Vermerk im lokalen Speicher Ihres Browsers (localStorage) abgelegt; dieser wird nicht an uns übermittelt und kann jederzeit in den Browsereinstellungen gelöscht werden.</p>
     <h2>Server-Logfiles</h2>
     <p>Beim Aufruf dieser Website werden durch den Hosting-Anbieter technisch notwendige Daten (z. B. IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browsertyp) in Logfiles gespeichert. Diese Daten dienen der Sicherheit und dem stabilen Betrieb der Website.</p>
     <h2>Cookies und Tracking</h2>
